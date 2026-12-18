@@ -1,0 +1,6 @@
+.git
+*.gif
+*.png
+build
+install
+log
